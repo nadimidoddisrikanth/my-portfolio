@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal developer portfolio of Nadimidoddi Srikanth — B.Tech CSE (Cyber Security) student at VNR VJIET, Hyderabad. Cybersecurity, Java & Full-Stack Developer." />
+  <title>Nadimidoddi Srikanth | Cybersecurity, Java &amp; Full-Stack Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./css/variables.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+</head>
+<body>
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Ambient Background -->
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-orb bg-orb-1"></div>
+    <div class="bg-orb bg-orb-2"></div>
+    <div class="bg-orb bg-orb-3"></div>
+  </div>
+
+  <!-- Header & Floating Pill Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#about" class="brand-logo" aria-label="Nadimidoddi Srikanth home">
+        <span class="brand-mark">&gt;_</span>
+        <span>srikanth.sec</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-pill-group">
+          <li><a class="nav-link active" href="#about">About</a></li>
+          <li><a class="nav-link" href="#education">Education</a></li>
+          <li><a class="nav-link" href="#skills">Skills</a></li>
+          <li><a class="nav-link" href="#projects">Projects</a></li>
+          <li><a class="nav-link" href="#certificates">Certificates</a></li>
+          <li><a class="nav-link" href="#resume">My Resume</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="cmd-trigger-btn" class="cmd-trigger-btn" type="button" aria-label="Open quick navigation palette">
+          <span>Quick Jump</span>
+          <span class="kbd-hint">Ctrl K</span>
+        </button>
+        <a class="nav-cta" href="#resume">My Resume</a>
+      </div>
+
+      <button
+        id="mobile-menu-btn"
+        class="mobile-menu-btn"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer-backdrop" class="mobile-drawer-backdrop" aria-hidden="true"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile navigation" aria-hidden="true">
+    <div class="drawer-header">
+      <span class="brand-logo">
+        <span class="brand-mark">&gt;_</span>
+        <span>Navigation</span>
+      </span>
+      <button id="drawer-close-btn" class="drawer-close-btn" type="button" aria-label="Close navigation menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <ul class="drawer-links">
+      <li><a class="drawer-link" href="#about">About <span>01</span></a></li>
+      <li><a class="drawer-link" href="#education">Education <span>02</span></a></li>
+      <li><a class="drawer-link" href="#skills">Skills <span>03</span></a></li>
+      <li><a class="drawer-link" href="#projects">Projects &amp; Honors <span>04</span></a></li>
+      <li><a class="drawer-link" href="#certificates">Certificates <span>05</span></a></li>
+      <li><a class="drawer-link" href="#resume">My Resume <span>06</span></a></li>
+      <li><a class="drawer-link" href="#contact">Contact <span>07</span></a></li>
+    </ul>
+
+    <div class="drawer-footer">
+      <a class="btn btn-secondary" style="flex:1;" href="https://github.com/nadimidoddisrikanth" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a class="btn btn-primary" style="flex:1;" href="https://www.linkedin.com/in/srikanth-nadimidoddi-50a04738a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- Hero & About Section -->
+    <section id="about" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-status">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.Tech CSE (Cyber Security) • 2nd Year @ VNR VJIET</span>
+          </div>
+
+          <h1 class="hero-name">
+            <span class="gradient-text">Nadimidoddi Srikanth</span>
+          </h1>
+
+          <p class="hero-headline">
+            B.Tech CSE (Cyber Security) Student | Cybersecurity, Java &amp; Full-Stack Developer
+          </p>
+
+          <div class="focus-rotator" aria-live="polite">
+            <span class="focus-prompt">$ focus --current</span>
+            <span id="focus-rotator-text" class="focus-value">Cybersecurity &amp; Digital Forensics</span>
+            <span class="focus-cursor" aria-hidden="true"></span>
+          </div>
+
+          <p class="hero-bio">
+            I am a 2nd-year <strong>B.Tech Computer Science and Engineering (Cyber Security)</strong> student at
+            <strong>VNR VJIET, Hyderabad</strong> with a strong academic foundation
+            (<strong>9.5/10 CGPA</strong> in Diploma in Computer Engineering and <strong>9.3/10 GPA</strong> in SSC).
+            Passionate about <strong>Cybersecurity</strong>, <strong>Application Security</strong>,
+            <strong>Digital Forensics</strong>, <strong>Java Development</strong>, <strong>Full-Stack Development</strong>,
+            and <strong>Software Engineering</strong>, I build practical systems across backend services, file recovery,
+            and forensic utilities.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="12 2 2 7 12 12 22 7 12 2" />
+                <polyline points="2 17 12 22 22 17" />
+                <polyline points="2 12 12 17 22 12" />
+              </svg>
+              <span>View Projects</span>
+            </a>
+
+            <a class="btn btn-secondary" href="#resume">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                <polyline points="14 2 14 8 20 8" />
+                <line x1="16" y1="13" x2="8" y2="13" />
+                <line x1="16" y1="17" x2="8" y2="17" />
+              </svg>
+              <span>My Resume</span>
+            </a>
+
+            <a class="btn btn-secondary" href="#certificates">
+              <span>Certificates</span>
+            </a>
+
+            <a class="btn btn-ghost" href="https://github.com/nadimidoddisrikanth" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+              </svg>
+              <span>GitHub</span>
+            </a>
+
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/srikanth-nadimidoddi-50a04738a/" target="_blank" rel="noopener noreferrer">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a class="btn btn-ghost" href="mailto:nadimidoddisrikanthsrikanth@gmail.com">
+              <span>Email</span>
+            </a>
+          </div>
+
+          <!-- Interactive Terminal Card -->
+          <div class="terminal-card" aria-label="Interactive developer profile console">
+            <div class="terminal-topbar">
+              <div class="terminal-dots" aria-hidden="true">
+                <span class="terminal-dot dot-red"></span>
+                <span class="terminal-dot dot-amber"></span>
+                <span class="terminal-dot dot-green"></span>
+              </div>
+              <div id="terminal-tabs" class="terminal-tabs" role="tablist" aria-label="Terminal profile tabs"></div>
+            </div>
+            <div id="terminal-body" class="terminal-body" role="tabpanel"></div>
+          </div>
+
+          <!-- Key Metrics Strip -->
+          <div class="hero-metrics">
+            <div class="metric-box">
+              <div class="metric-num">9.5/10</div>
+              <div class="metric-label">Diploma CGPA</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-num">5</div>
+              <div class="metric-label">Tech Projects</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-num">6+</div>
+              <div class="metric-label">Verified Certs</div>
+            </div>
+            <div class="metric-box">
+              <div class="metric-num">1st</div>
+              <div class="metric-label">Srujana District</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Executive HUD Portrait Card -->
+        <aside class="profile-card reveal" aria-label="Developer portrait">
+          <div class="profile-frame-wrap">
+            <div class="profile-img-inner">
+              <img
+                id="profile-img"
+                class="profile-img"
+                src="./assets/srikanth-profile.jpg"
+                alt="Portrait of Nadimidoddi Srikanth"
+                loading="eager"
+              />
+              <div class="profile-hud-badge">
+                <div>
+                  <div class="hud-title">Srikanth Nadimidoddi</div>
+                  <div class="hud-sub">VNR VJIET • Cyber Security</div>
+                </div>
+                <span class="mini-pill highlight">Active</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="profile-badge-row">
+            <span class="mini-pill highlight">Cyber Ambassador</span>
+            <span class="mini-pill">Srujana 1st Prize</span>
+            <span class="mini-pill">Hyderabad, IN</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Academic Background</span>
+            <h2 class="section-title">Education</h2>
+            <p class="section-subtitle">
+              Strong academic track record across cybersecurity, computer engineering, and core fundamentals.
+            </p>
+          </div>
+        </div>
+
+        <div class="education-timeline">
+          <article class="glass-card edu-card reveal">
+            <div class="edu-top">
+              <h3 class="edu-degree">B.Tech – Computer Science and Engineering (Cyber Security)</h3>
+              <span class="edu-period">2026 – 2029 (2nd Year)</span>
+            </div>
+            <p class="edu-school">VNR Vignana Jyothi Institute of Engineering and Technology (VNR VJIET), Hyderabad</p>
+            <span class="edu-score">Focus: Application Security, Digital Forensics &amp; Software Engineering</span>
+          </article>
+
+          <article class="glass-card edu-card reveal">
+            <div class="edu-top">
+              <h3 class="edu-degree">Diploma – Computer Engineering</h3>
+              <span class="edu-period">2023 – 2026</span>
+            </div>
+            <p class="edu-school">Government Polytechnic, Nizamabad</p>
+            <span class="edu-score">CGPA: 9.5 / 10</span>
+          </article>
+
+          <article class="glass-card edu-card reveal">
+            <div class="edu-top">
+              <h3 class="edu-degree">Secondary School Certificate (SSC)</h3>
+              <span class="edu-period">2022 – 2023</span>
+            </div>
+            <p class="edu-school">MJP Telangana BC Residential Educational Institution (MJP TGBCREIS), Thuniki</p>
+            <span class="edu-score">GPA: 9.3 / 10</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Technical Arsenal</span>
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-subtitle">
+              Filter by domain or search any technology to highlight matching skills.
+            </p>
+          </div>
+        </div>
+
+        <div class="controls-row reveal">
+          <div id="skills-filter-bar" class="filter-bar" role="group" aria-label="Filter technical skills by category">
+            <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Domains</button>
+            <button type="button" class="filter-btn" data-filter="security" aria-pressed="false">Cybersecurity</button>
+            <button type="button" class="filter-btn" data-filter="development" aria-pressed="false">Languages &amp; Full-Stack</button>
+            <button type="button" class="filter-btn" data-filter="core" aria-pressed="false">Core CS</button>
+            <button type="button" class="filter-btn" data-filter="tools" aria-pressed="false">Tools &amp; Platforms</button>
+          </div>
+
+          <div class="skill-search-wrap">
+            <svg class="skill-search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <line x1="21" y1="21" x2="16.65" y2="16.65" />
+            </svg>
+            <input
+              id="skill-search-input"
+              class="skill-search-input"
+              type="search"
+              placeholder="Search skills (e.g. Java, SQL)..."
+              aria-label="Search technical skills"
+            />
+          </div>
+        </div>
+
+        <div id="skills-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- Projects & Achievements Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Engineering &amp; Recognition</span>
+            <h2 class="section-title">Achievements &amp; Projects</h2>
+            <p class="section-subtitle">
+              Telangana Police Cyber Ambassador recognition, Srujana Tech Fest honors, and full-stack &amp; security systems built from scratch.
+            </p>
+          </div>
+        </div>
+
+        <!-- Achievements & Leadership -->
+        <div id="achievements-grid" class="achievements-grid"></div>
+
+        <!-- Projects Filter & Grid -->
+        <div id="projects-filter-bar" class="filter-bar reveal" style="margin-bottom: 24px;" role="group" aria-label="Filter projects by category">
+          <button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All Projects</button>
+          <button type="button" class="filter-btn" data-filter="fullstack" aria-pressed="false">Full-Stack &amp; Backend</button>
+          <button type="button" class="filter-btn" data-filter="security" aria-pressed="false">Cybersecurity &amp; Systems</button>
+          <button type="button" class="filter-btn" data-filter="innovation" aria-pressed="false">Innovation</button>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Verified Credentials</span>
+            <h2 class="section-title">Certificates</h2>
+            <p class="section-subtitle">
+              Click any certificate preview or <strong>View Certificate</strong> button to inspect the official document inside the interactive viewer.
+            </p>
+          </div>
+        </div>
+
+        <div id="certs-grid" class="certs-grid"></div>
+      </div>
+    </section>
+
+    <!-- My Resume Section -->
+    <section id="resume" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Curriculum Vitae</span>
+            <h2 class="section-title">My Resume</h2>
+            <p class="section-subtitle">
+              Inspect my full resume directly in the embedded viewer, open it in a new tab, or download a PDF copy.
+            </p>
+          </div>
+        </div>
+
+        <div class="resume-shell">
+          <aside class="glass-card resume-summary-card reveal">
+            <div>
+              <p class="resume-block-title">Candidate Overview</p>
+              <h3 style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700;">
+                Srikanth Nadimidoddi
+              </h3>
+              <p style="font-size: 0.88rem; color: var(--text-secondary); margin-top: 6px;">
+                Cybersecurity | Java Developer | Full-Stack Developer | Software Engineering
+              </p>
+            </div>
+
+            <div>
+              <p class="resume-block-title">Key Highlights</p>
+              <ul class="resume-highlight-list">
+                <li>2nd-year B.Tech CSE (Cyber Security) at VNR VJIET; Diploma in CSE with 9.5/10 CGPA.</li>
+                <li>Built 5 software &amp; cybersecurity projects including deployed Kisan Asara web app, Smart Surplus backend, Incident Response Tool, and File Recovery System.</li>
+                <li>1st Prize at District-Level Srujana Tech Fest 2025–26 &amp; State-Level Representative at GPT Masab Tank, Hyderabad.</li>
+                <li>Appointed Cyber Ambassador &amp; Speaker by Nizamabad Police Commissionerate (Telangana Police).</li>
+                <li>Certified across Commonwealth Bank Forage Cyber Simulation, NVIDIA GenAI, Nasscom EDA, and IBM SkillsBuild.</li>
+              </ul>
+            </div>
+
+            <div>
+              <p class="resume-block-title">Soft Skills</p>
+              <div class="skill-tags">
+                <span class="skill-tag">Leadership</span>
+                <span class="skill-tag">Teamwork &amp; Collaboration</span>
+                <span class="skill-tag">Communication</span>
+                <span class="skill-tag">Problem Solving</span>
+                <span class="skill-tag">Quick Learner</span>
+                <span class="skill-tag">Adaptability</span>
+              </div>
+            </div>
+
+            <div class="resume-actions">
+              <a
+                class="btn btn-primary"
+                href="./assets/Srikanth_Nadimidoddi_Resume.pdf"
+                download="Srikanth_Nadimidoddi_Resume.pdf"
+              >
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                <span>Download Resume (PDF)</span>
+              </a>
+              <a
+                class="btn btn-secondary"
+                href="./assets/Srikanth_Nadimidoddi_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <span>Open Full-Screen PDF</span>
+              </a>
+            </div>
+          </aside>
+
+          <div class="glass-card resume-viewer-card reveal">
+            <div class="resume-viewer-toolbar">
+              <span class="resume-file-pill">Srikanth_Nadimidoddi_Resume.pdf</span>
+              <a
+                href="./assets/Srikanth_Nadimidoddi_Resume.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+                style="font-size: 0.82rem; color: var(--accent-secondary); font-family: var(--font-mono);"
+              >
+                Open in New Tab ↗
+              </a>
+            </div>
+            <div class="resume-iframe-wrap">
+              <iframe
+                class="resume-iframe"
+                src="./assets/Srikanth_Nadimidoddi_Resume.pdf#view=FitH"
+                title="Nadimidoddi Srikanth Resume PDF Preview"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-eyebrow">Connect</span>
+            <h2 class="section-title">Contact</h2>
+            <p class="section-subtitle">
+              Seeking Software Developer, Java, Full-Stack, and Cybersecurity Intern roles. Reach out directly below.
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="glass-card contact-info-card reveal">
+            <h3 style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700;">
+              Direct Channels
+            </h3>
+            <p style="margin-top: 6px; color: var(--text-secondary); font-size: 0.92rem;">
+              Connect via email, phone, GitHub, or LinkedIn.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-item-left">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <rect x="2" y="4" width="20" height="16" rx="2" />
+                      <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="contact-label">Email</div>
+                    <a class="contact-value" href="mailto:nadimidoddisrikanthsrikanth@gmail.com">
+                      nadimidoddisrikanthsrikanth@gmail.com
+                    </a>
+                  </div>
+                </div>
+                <button id="copy-email-btn" class="copy-btn" type="button">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-left">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="contact-label">Phone</div>
+                    <a class="contact-value" href="tel:+916303555690">+91 6303555690</a>
+                  </div>
+                </div>
+                <button id="copy-phone-btn" class="copy-btn" type="button">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-left">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="contact-label">GitHub</div>
+                    <a class="contact-value" href="https://github.com/nadimidoddisrikanth" target="_blank" rel="noopener noreferrer">
+                      github.com/nadimidoddisrikanth
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-left">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                      <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="contact-label">LinkedIn</div>
+                    <a class="contact-value" href="https://www.linkedin.com/in/srikanth-nadimidoddi-50a04738a/" target="_blank" rel="noopener noreferrer">
+                      linkedin.com/in/srikanth-nadimidoddi-50a04738a
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-left">
+                  <div class="contact-icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                      <circle cx="12" cy="10" r="3" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div class="contact-label">Location</div>
+                    <span class="contact-value">Hyderabad, Telangana, India</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card contact-form-card reveal">
+            <h3 style="font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; margin-bottom: 16px;">
+              Send a Message
+            </h3>
+
+            <form id="contact-form" class="contact-form" novalidate>
+              <div class="form-field">
+                <label class="form-label" for="sender-name">Your Name</label>
+                <input class="form-input" id="sender-name" name="name" type="text" placeholder="Enter your name" required />
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="sender-email">Email Address</label>
+                <input class="form-input" id="sender-email" name="email" type="email" placeholder="you@example.com" required />
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="sender-message">Message</label>
+                <textarea class="form-textarea" id="sender-message" name="message" placeholder="Write your message..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Compose Email</button>
+              <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Certificate Viewer Modal / Lightbox -->
+  <div
+    id="cert-modal-backdrop"
+    class="cert-modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="cert-modal-title"
+    aria-hidden="true"
+  >
+    <div class="cert-modal">
+      <div class="cert-modal-header">
+        <div>
+          <h3 id="cert-modal-title" class="cert-modal-title">Certificate Title</h3>
+          <p id="cert-modal-meta" class="cert-modal-meta">Issuer • Date</p>
+        </div>
+        <button id="cert-modal-close" class="cert-modal-close" type="button" aria-label="Close certificate viewer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="cert-modal-body">
+        <p id="cert-modal-desc" class="cert-modal-desc"></p>
+        <div id="cert-viewer-stage" class="cert-viewer-stage"></div>
+      </div>
+
+      <div class="cert-modal-footer">
+        <div class="cert-nav-group">
+          <button id="cert-prev-btn" type="button" class="btn btn-secondary">Previous</button>
+          <button id="cert-next-btn" type="button" class="btn btn-secondary">Next</button>
+        </div>
+        <a id="cert-modal-open-asset" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+          Open File in New Tab
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick Jump Command Palette (Ctrl+K) -->
+  <div id="cmd-backdrop" class="cmd-backdrop" role="dialog" aria-modal="true" aria-label="Quick navigation command palette" aria-hidden="true">
+    <div class="cmd-dialog">
+      <div class="cmd-input-wrap">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8" />
+          <line x1="21" y1="21" x2="16.65" y2="16.65" />
+        </svg>
+        <input id="cmd-input" class="cmd-input" type="text" placeholder="Type a section, Resume, GitHub, LinkedIn..." aria-label="Search commands" />
+        <span class="kbd-hint">ESC</span>
+      </div>
+      <div id="cmd-results" class="cmd-results"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footer-year">2026</span> Nadimidoddi Srikanth. Hyderabad, Telangana, India.</p>
+      <div class="footer-links">
+        <a href="#resume">My Resume</a>
+        <a href="https://github.com/nadimidoddisrikanth" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/srikanth-nadimidoddi-50a04738a/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:nadimidoddisrikanthsrikanth@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
